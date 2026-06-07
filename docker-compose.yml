@@ -1,0 +1,17 @@
+services:
+  portfolio:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - OPENROUTER_MODEL=${OPENROUTER_MODEL:-inclusionai/ling-2.6-flash}
+      - OPENROUTER_TIMEOUT_MS=${OPENROUTER_TIMEOUT_MS:-18000}
+      - SITE_URL=${SITE_URL:-http://localhost:3000}
+      # Si tu utilises Firebase, décommente ces deux lignes :
+      # - GOOGLE_APPLICATION_CREDENTIALS=/secrets/firebase.json
+      # - FIREBASE_CONFIG=${FIREBASE_CONFIG}
+    # volumes:
+    #   - ./firebase-service-account.json:/secrets/firebase.json:ro

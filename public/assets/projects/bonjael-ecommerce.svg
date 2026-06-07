@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+  <title id="title">Apercu projet Bonjael E-commerce</title>
+  <desc id="desc">Maquette de boutique e-commerce WordPress avec fiche produit et panier.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FEF8EE"/>
+      <stop offset="1" stop-color="#FDEFD4"/>
+    </linearGradient>
+    <linearGradient id="product" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A7155"/>
+      <stop offset="1" stop-color="#F7941D"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="42" fill="url(#bg)"/>
+  <rect x="76" y="64" width="808" height="492" rx="34" fill="#FFFFFF"/>
+  <rect x="76" y="64" width="808" height="72" rx="34" fill="#0F1925"/>
+  <circle cx="128" cy="100" r="12" fill="#F7941D"/>
+  <circle cx="164" cy="100" r="12" fill="#4BACC6"/>
+  <circle cx="200" cy="100" r="12" fill="#3A7155"/>
+  <text x="108" y="190" fill="#0F1925" font-family="Monda, Arial, sans-serif" font-size="34" font-weight="700">Bonjael E-commerce</text>
+  <text x="108" y="226" fill="#585754" font-family="Monda, Arial, sans-serif" font-size="18">WordPress + WooCommerce</text>
+  <rect x="108" y="272" width="286" height="214" rx="28" fill="#F5F5F2"/>
+  <rect x="174" y="316" width="154" height="126" rx="24" fill="url(#product)"/>
+  <rect x="454" y="278" width="272" height="28" rx="14" fill="#E8E7E3"/>
+  <rect x="454" y="326" width="336" height="28" rx="14" fill="#E8E7E3"/>
+  <rect x="454" y="392" width="160" height="54" rx="27" fill="#F7941D"/>
+  <text x="494" y="427" fill="#FFFFFF" font-family="Monda, Arial, sans-serif" font-size="18" font-weight="700">Acheter</text>
+  <rect x="642" y="392" width="148" height="54" rx="27" fill="#EEF7FB"/>
+  <text x="672" y="427" fill="#2B7890" font-family="Monda, Arial, sans-serif" font-size="18" font-weight="700">Panier</text>
+  <text x="108" y="520" fill="#3F3E3B" font-family="Monda, Arial, sans-serif" font-size="18" font-weight="700">CO Digitale</text>
+  <text x="746" y="520" fill="#E07B0E" font-family="Monda, Arial, sans-serif" font-size="18" font-weight="700">2026</text>
+</svg>

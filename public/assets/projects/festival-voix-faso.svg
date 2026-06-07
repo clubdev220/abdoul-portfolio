@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+  <title id="title">Apercu projet Festival Les Voix du Faso</title>
+  <desc id="desc">Composition evenementielle avec scene, photographie et piste audio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141210"/>
+      <stop offset="0.5" stop-color="#0F1925"/>
+      <stop offset="1" stop-color="#3A7155"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7941D"/>
+      <stop offset="1" stop-color="#4BACC6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="42" fill="url(#bg)"/>
+  <text x="78" y="116" fill="#FFFFFF" font-family="Monda, Arial, sans-serif" font-size="34" font-weight="700">Festival Les Voix du Faso</text>
+  <text x="78" y="154" fill="#C8D2DF" font-family="Monda, Arial, sans-serif" font-size="18">Photo + montage video + mixage</text>
+  <rect x="78" y="204" width="360" height="262" rx="26" fill="#FFFFFF" opacity="0.1"/>
+  <path d="M118 408 C178 330, 246 360, 302 286 C342 234, 378 254, 402 224" fill="none" stroke="url(#stage)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="176" cy="304" r="34" fill="#F7941D"/>
+  <circle cx="310" cy="348" r="46" fill="#4BACC6"/>
+  <rect x="488" y="204" width="166" height="126" rx="22" fill="#FFFFFF" opacity="0.18"/>
+  <rect x="686" y="204" width="166" height="126" rx="22" fill="#FFFFFF" opacity="0.12"/>
+  <rect x="488" y="358" width="364" height="108" rx="22" fill="#FFFFFF" opacity="0.1"/>
+  <path d="M522 414 H812" stroke="#F7941D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M522 438 H704" stroke="#4BACC6" stroke-width="10" stroke-linecap="round"/>
+  <text x="78" y="526" fill="#FFFFFF" font-family="Monda, Arial, sans-serif" font-size="18" font-weight="700">Production culturelle</text>
+  <text x="790" y="526" fill="#F7941D" font-family="Monda, Arial, sans-serif" font-size="18" font-weight="700">2025</text>
+</svg>
